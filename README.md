@@ -1,4 +1,4 @@
-# quiz
+# Quiz-App-using-Flutter
 
 A new Flutter project.
 
